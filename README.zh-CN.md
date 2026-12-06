@@ -10,17 +10,17 @@
 
 **Origami Bookhouse / Qiufen Paper Realms｜浏览器可运行原型 · 开发中 · 计划发布开源样例**
 
-![本地运行实拍：夜景、纸鹤、浮灯及楼阁](assets/origami-bookhouse/screenshots/lantern-flight.jpg)
+![本地运行实拍：夜景、纸鹤、浮灯及楼阁](lantern-flight.jpg)
 
 如果一本书是一个可以走进去的地方呢？秋分纸境把五卷文学场景变成可游览的 3D 立体书，用纸艺地景、桥梁、水面和人物将文学阅读与探索体验串联起来。
 
-![从本地运行录屏中截取的六秒开书动画](assets/origami-bookhouse/demos/book-opening-preview.gif)
+![从本地运行录屏中截取的六秒开书动画](book-opening-preview.gif)
 
-*实际本地运行画面，并非概念效果图。* [完整约18秒演示视频（MP4）](assets/origami-bookhouse/demos/origami-bookhouse-walkthrough.mp4)
+*实际本地运行画面，并非概念效果图。* [完整约18秒演示视频（MP4）](origami-bookhouse-walkthrough.mp4)
 
 | 实时翻页 | 春卷河岸 |
 | --- | --- |
-| ![翻起的书页](assets/origami-bookhouse/screenshots/page-turn.jpg) | ![河岸、桥梁与居民](assets/origami-bookhouse/screenshots/spring-riverside.jpg) |
+| ![翻起的书页](page-turn.jpg) | ![河岸、桥梁与居民](spring-riverside.jpg) |
 
 ### 已实现内容
 
@@ -42,9 +42,9 @@
 
 | 小红书 — 词库 | 微信 — 练笔 | 微信 — 文脉年表 |
 | :---: | :---: | :---: |
-| <img src="assets/xhs-toolkit/screenshots/xiaohongshu-library.png" width="220" alt="词条搜索与学习筛选"> | <img src="assets/xhs-toolkit/screenshots/wechat-essay.png" width="220" alt="练笔与草稿编辑"> | <img src="assets/xhs-toolkit/screenshots/wechat-timeline.png" width="220" alt="中外文学对照年表"> |
+| <img src="xiaohongshu-library.png" width="220" alt="词条搜索与学习筛选"> | <img src="wechat-essay.png" width="220" alt="练笔与草稿编辑"> | <img src="wechat-timeline.png" width="220" alt="中外文学对照年表"> |
 
-[查看7秒小红书小工具录屏（MP4）](assets/xhs-toolkit/demos/xiaohongshu-walkthrough.mp4)
+[查看7秒小红书小工具录屏（MP4）](xiaohongshu-walkthrough.mp4)
 
 ### 同一学习流程，两个平台实现
 

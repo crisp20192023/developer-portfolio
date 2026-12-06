@@ -10,17 +10,17 @@ I build software for Chinese literature study and interactive reading, combining
 
 **秋分纸境 | Playable browser prototype · In development · Open-source demo planned**
 
-![Night scene with a flying paper crane, lanterns and illuminated pavilions, captured from the running prototype](assets/origami-bookhouse/screenshots/lantern-flight.jpg)
+![Night scene with a flying paper crane, lanterns and illuminated pavilions, captured from the running prototype](lantern-flight.jpg)
 
 What if a book were a place you could actually walk through? Origami Bookhouse turns five literary realms into the pages of a navigable 3D pop-up book. Its illustrated paper landscapes, bridges, water and characters connect literary reading with exploration.
 
-![Opening and unfolding the book into an explorable scene, a six-second excerpt from the local runtime recording](assets/origami-bookhouse/demos/book-opening-preview.gif)
+![Opening and unfolding the book into an explorable scene, a six-second excerpt from the local runtime recording](book-opening-preview.gif)
 
-*Actual local runtime capture, not a concept render.* [Full 18-second walkthrough (MP4)](assets/origami-bookhouse/demos/origami-bookhouse-walkthrough.mp4)
+*Actual local runtime capture, not a concept render.* [Full 18-second walkthrough (MP4)](origami-bookhouse-walkthrough.mp4)
 
 | Real-time page turn | Spring riverside realm |
 | --- | --- |
-| ![Paper page unfolding above the book](assets/origami-bookhouse/screenshots/page-turn.jpg) | ![Spring landscape with a bridge, residents and water](assets/origami-bookhouse/screenshots/spring-riverside.jpg) |
+| ![Paper page unfolding above the book](page-turn.jpg) | ![Spring landscape with a bridge, residents and water](spring-riverside.jpg) |
 
 ### What I have built
 
@@ -42,9 +42,9 @@ One product, two platform-specific implementations for Chinese literature gradua
 
 | Xiaohongshu — concept library | WeChat — essay practice | WeChat — literary timeline |
 | :---: | :---: | :---: |
-| <img src="assets/xhs-toolkit/screenshots/xiaohongshu-library.png" width="220" alt="Concept search and study filters"> | <img src="assets/xhs-toolkit/screenshots/wechat-essay.png" width="220" alt="Essay practice and draft editor"> | <img src="assets/xhs-toolkit/screenshots/wechat-timeline.png" width="220" alt="Comparative literary timeline"> |
+| <img src="xiaohongshu-library.png" width="220" alt="Concept search and study filters"> | <img src="wechat-essay.png" width="220" alt="Essay practice and draft editor"> | <img src="wechat-timeline.png" width="220" alt="Comparative literary timeline"> |
 
-[View the 7-second Xiaohongshu walkthrough (MP4)](assets/xhs-toolkit/demos/xiaohongshu-walkthrough.mp4)
+[View the 7-second Xiaohongshu walkthrough (MP4)](xiaohongshu-walkthrough.mp4)
 
 ### Two implementations, one learning workflow
 
